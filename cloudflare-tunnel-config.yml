@@ -1,0 +1,27 @@
+tunnel: your-tunnel-id-here
+credentials-file: C:\Users\YourUsername\.cloudflared\your-tunnel-id.json
+
+ingress:
+  # Simple UI for your son (fooocus.codeblazar.org)
+  - hostname: fooocus.codeblazar.org
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: false
+      connectTimeout: 30s
+      tlsTimeout: 10s
+      tcpKeepAlive: 30s
+      keepAliveTimeout: 90s
+  
+  # API for colleagues (fooocus-api.codeblazar.org) 
+  - hostname: fooocus-api.codeblazar.org
+    service: http://localhost:8888
+    originRequest:
+      # Preserve original headers for API authentication
+      noTLSVerify: false
+      connectTimeout: 30s
+      tlsTimeout: 10s
+      tcpKeepAlive: 30s
+      keepAliveTimeout: 90s
+  
+  # Catch-all rule (required)
+  - service: http_status:404

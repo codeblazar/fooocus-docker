@@ -1,0 +1,62 @@
+# Environment files
+.env
+
+# Generated images and outputs
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# AI Models (too large for git)
+models/
+
+# Node.js dependencies
+ui/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker volumes
+.docker/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Cloudflare tunnel credentials (security sensitive)
+cloudflared/
+*.json
+*.pem
+
+# Backup files
+*.bak
+*.backup
